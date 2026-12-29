@@ -16,6 +16,7 @@ from PIL import Image
 from pipeline.config_loader import load_env, load_settings, resolve_path
 
 LAN_WORKER_SCRIPT = '''
+import subprocess
 import sys
 from pathlib import Path
 from PIL import Image
@@ -24,6 +25,23 @@ in_path = Path(sys.argv[1])
 out_path = Path(sys.argv[2])
 scale = int(sys.argv[3]) if len(sys.argv) > 3 else 4
 
+# 1. Prefer realesrgan-ncnn-vulkan (works on AMD/NVIDIA/Intel GPUs via Vulkan, no PyTorch needed)
+vulkan_dir = Path.home() / ".lan_render_tools" / "realesrgan"
+vulkan_exe = vulkan_dir / "realesrgan-ncnn-vulkan.exe"
+if vulkan_exe.exists():
+    cmd = [
+        str(vulkan_exe),
+        "-i", str(in_path),
+        "-o", str(out_path),
+        "-n", "realesrgan-x4plus",
+        "-s", str(scale),
+        "-f", "png",
+    ]
+    proc = subprocess.run(cmd, cwd=str(vulkan_dir), capture_output=True, text=True)
+    if proc.returncode == 0 and out_path.exists() and out_path.stat().st_size > 0:
+        sys.exit(0)
+
+# 2. Fallback to Python PyTorch Real-ESRGAN if installed
 try:
     import cv2
     from basicsr.archs.rrdbnet_arch import RRDBNet
@@ -43,7 +61,7 @@ try:
     output, _ = upsampler.enhance(img, outscale=scale)
     cv2.imwrite(str(out_path), output)
 except Exception:
-    # Graceful fallback if Real-ESRGAN weights are not installed on the worker yet
+    # 3. Last-resort fallback: Pillow Lanczos
     with Image.open(in_path) as im:
         im = im.convert("RGB")
         im = im.resize((im.width * scale, im.height * scale), Image.Resampling.LANCZOS)

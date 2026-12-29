@@ -48,10 +48,18 @@ def _call_cloudflare(prompt: str, width: int, height: int, steps: int, timeout: 
 
     model = load_settings()["generation"]["cloudflare_model"]
     url = f"https://api.cloudflare.com/client/v4/accounts/{account_id}/ai/run/{model}"
+    payload: Dict[str, Any] = {"prompt": prompt}
+    if "flux-1-schnell" in model:
+        # Cloudflare's FLUX.1-schnell schema uses `steps` (1..8) and rejects width/height/num_steps.
+        payload["steps"] = max(1, min(int(steps), 8))
+    elif "lucid-origin" in model:
+        payload.update({"num_steps": max(1, min(int(steps), 40)), "width": width, "height": height, "guidance": 4.5})
+    else:
+        payload.update({"num_steps": steps, "width": width, "height": height})
     resp = requests.post(
         url,
         headers={"Authorization": f"Bearer {token}", "Content-Type": "application/json"},
-        json={"prompt": prompt, "num_steps": steps, "width": width, "height": height},
+        json=payload,
         timeout=timeout,
     )
     if resp.status_code != 200:

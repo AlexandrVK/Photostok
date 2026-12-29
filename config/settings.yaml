@@ -9,12 +9,12 @@ paths:
 
 generation:
   provider: cloudflare
-  cloudflare_model: "@cf/black-forest-labs/flux-1-schnell"
+  cloudflare_model: "@cf/leonardo/lucid-origin"
   hf_model: "black-forest-labs/FLUX.1-schnell"
-  default_steps: 6
-  default_width: 1024
-  default_height: 1024
-  request_timeout_sec: 90
+  default_steps: 25
+  default_width: 1344
+  default_height: 768
+  request_timeout_sec: 120
 
 upscale:
   target_scale: 4

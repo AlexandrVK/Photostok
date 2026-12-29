@@ -9,9 +9,11 @@ niches:
     min_sharpness: 10.0
     aspect_ratio: "16:9"
     style_anchor: >-
-      ultra clean commercial 3D studio render, matte dark obsidian and deep navy architectural minimalism,
-      subtle cyan rim lighting, crisp shadows, no text, no letters, no numbers, no logos, no people, no hands,
-      generous empty negative copy space on the right two thirds for website headline
+      photorealistic Octane 3D commercial product photography studio render, widescreen 16:9 framing,
+      rich architectural dark obsidian and midnight navy materials, crisp volumetric cyan rim lighting,
+      realistic studio reflections and shadows, sharp micro-texture on stone and matte slate floor,
+      empty podium with generous clean dark negative copy space on the right two thirds for website headline,
+      no text, no letters, no numbers, no logos, no products, no people, no hands
     base_keywords:
       - product podium
       - dark minimalist background
@@ -46,13 +48,13 @@ niches:
     series_prompts:
       - slug: "obsid_cyl"
         title: "Dark obsidian cylinder podium on navy tech background with copy space"
-        subject: "single low cylindrical matte obsidian product podium positioned on the left third, faint glowing cyan fiber line along the floor edge"
+        subject: "sleek matte dark obsidian cylindrical product podium with chamfered brushed gunmetal rim on the left third, thin glowing cyan fiber-optic light ring around its base, reflective dark architectural slate floor, subtle geometric concrete wall panels in background"
       - slug: "glass_tier"
         title: "Frosted dark glass tiered pedestal for enterprise software showcase"
-        subject: "two-tier smoked frosted glass pedestal on the left side over matte slate floor, subtle volumetric azure rim light"
+        subject: "luxury two-tier smoked frosted dark glass circular pedestal on the left third with beveled glowing cyan edges, crisp light refraction and soft volumetric azure spotlight on matte dark slate floor, minimalist architectural curved wall backdrop"
       - slug: "hex_stage"
         title: "Minimalist hexagonal dark stone stage with subtle blue rim light"
-        subject: "low brushed charcoal hexagonal display platform on the left third, clean dark navy gradient backdrop"
+        subject: "architectural hexagonal dark brushed charcoal stone display podium on the left third with recessed titanium bevel and crisp electric blue LED underglow along the base, subtle vertical ribbed architectural shadow backdrop"
       - slug: "arch_grid"
         title: "Sleek matte black geometric plinth with subtle illuminated floor line"
         subject: "rectangular beveled matte black plinth placed left-of-center, delicate thin cyan light reflection on dark concrete floor"
