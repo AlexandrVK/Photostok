@@ -1,0 +1,91 @@
+# Strict IP & platform compliance stoplist.
+# Any match in Title, Keywords, or Prompt blocks submission in validate.py.
+
+banned_metadata_words:
+  - midjourney
+  - flux
+  - dall-e
+  - dalle
+  - stable diffusion
+  - stablediffusion
+  - firefly
+  - ideogram
+  - leonardo
+  - ai
+  - a.i.
+  - ai-generated
+  - ai generated
+  - generative ai
+  - artificial intelligence
+  - 4k
+  - 8k
+  - uhd
+  - full hd
+  - vector
+  - eps
+  - svg
+  - psd
+  - png
+  - clipart
+  - watermark
+  - copyrighted
+
+banned_ip_brands:
+  - apple
+  - iphone
+  - ipad
+  - macbook
+  - airpods
+  - nike
+  - adidas
+  - puma
+  - gucci
+  - chanel
+  - dior
+  - prada
+  - rolex
+  - hermes
+  - louis vuitton
+  - tesla
+  - bmw
+  - mercedes
+  - ferrari
+  - porsche
+  - sony
+  - samsung
+  - canon
+  - nikon
+  - google
+  - microsoft
+  - meta
+  - amazon
+  - adobe
+  - netflix
+  - disney
+  - marvel
+  - pixar
+  - nintendo
+  - pokemon
+  - lego
+  - starbucks
+  - coca-cola
+  - cocacola
+  - pepsi
+  - openai
+  - chatgpt
+
+banned_prompt_phrases:
+  - trending on artstation
+  - in the style of
+  - by greg rutkowski
+  - watermark
+  - signature
+  - company logo
+  - brand logo
+  - human hands
+  - close up face
+  - portrait of
+  - celebrity
+
+# Characters disallowed in Adobe Stock Title
+disallowed_title_chars: ",;:|/\\<>\"'`~@#$%^&*+={}[]"

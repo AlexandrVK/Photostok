@@ -1,0 +1,63 @@
+paths:
+  inbox_dir: data/00_inbox
+  raw_dir: data/01_raw
+  upscaled_dir: data/02_upscaled
+  ready_adobe_dir: data/03_ready_adobe
+  ready_freepik_dir: data/03_ready_freepik
+  rejected_dir: data/rejected_local
+  tracker_db: tracker.db
+
+generation:
+  provider: cloudflare
+  cloudflare_model: "@cf/black-forest-labs/flux-1-schnell"
+  hf_model: "black-forest-labs/FLUX.1-schnell"
+  default_steps: 6
+  default_width: 1024
+  default_height: 1024
+  request_timeout_sec: 90
+
+upscale:
+  target_scale: 4
+  # Aspect ratios to export after upscale: "16:9" (hero banner), "9:16" (social/vertical), "4:3", "1:1"
+  default_aspect: "16:9"
+  # Allowed: "lan_render", "colab_manual", "pillow_fallback"
+  backend: "lan_render"
+
+adobe_stock:
+  format: JPEG
+  color_profile: sRGB
+  min_mp: 4.0
+  max_mp: 100.0
+  max_file_size_mb: 45.0
+  max_filename_len: 30
+  max_title_len: 70
+  min_keywords: 20
+  max_keywords: 49
+  jpeg_quality: 94
+  csv_delimiter: ","
+  sftp_host: sftp.contributor.adobestock.com
+  sftp_port: 22
+
+freepik:
+  format: JPEG
+  color_profile: sRGB
+  min_mp: 4.0
+  min_short_side_px: 2000
+  max_long_side_px: 10000
+  min_file_size_mb: 1.5
+  max_file_size_mb: 250.0
+  max_title_len: 70
+  max_prompt_len: 500
+  required_ai_tag: "_ai_generated"
+  default_model_label: "Flux 1"
+  jpeg_quality: 96
+  # If clean minimalist JPEG is < 1.5 MB, add imperceptible micro-grain (std 0.6..1.8) only for Freepik copy
+  auto_pad_min_size: true
+  csv_delimiter: ";"
+
+qa:
+  # Sharpness (Laplacian variance) floor; soft abstract gradients use lower floor from niches.yaml
+  default_min_sharpness: 12.0
+  max_clipped_white_ratio: 0.35
+  max_clipped_black_ratio: 0.65
+  min_dynamic_range: 30.0

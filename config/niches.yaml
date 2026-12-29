@@ -1,0 +1,177 @@
+# Approved 3 commercial micro-niches for initial test batch (10-15 files per niche).
+# Adobe Stock Category IDs: 3=Business, 5=Environment, 8=Graphic Resources, 19=Technology.
+
+niches:
+  b2b_cyber_podium:
+    code: "cyb"
+    name: "B2B Cybersecurity & SaaS Dark Podiums"
+    adobe_category: 19
+    min_sharpness: 10.0
+    aspect_ratio: "16:9"
+    style_anchor: >-
+      ultra clean commercial 3D studio render, matte dark obsidian and deep navy architectural minimalism,
+      subtle cyan rim lighting, crisp shadows, no text, no letters, no numbers, no logos, no people, no hands,
+      generous empty negative copy space on the right two thirds for website headline
+    base_keywords:
+      - product podium
+      - dark minimalist background
+      - cybersecurity concept
+      - b2b technology
+      - saas landing page
+      - copy space
+      - empty pedestal
+      - enterprise software
+      - obsidian texture
+      - deep navy
+      - studio lighting
+      - architectural minimalism
+      - data security
+      - cloud infrastructure
+      - modern presentation
+      - website banner
+      - commercial backdrop
+      - clean composition
+      - geometric stage
+      - matte surface
+      - cyan accent light
+      - futuristic studio
+      - digital protection
+      - corporate template
+      - no people
+      - negative space
+      - 3d render
+      - minimal display
+      - tech showcase
+      - sleek design
+    series_prompts:
+      - slug: "obsid_cyl"
+        title: "Dark obsidian cylinder podium on navy tech background with copy space"
+        subject: "single low cylindrical matte obsidian product podium positioned on the left third, faint glowing cyan fiber line along the floor edge"
+      - slug: "glass_tier"
+        title: "Frosted dark glass tiered pedestal for enterprise software showcase"
+        subject: "two-tier smoked frosted glass pedestal on the left side over matte slate floor, subtle volumetric azure rim light"
+      - slug: "hex_stage"
+        title: "Minimalist hexagonal dark stone stage with subtle blue rim light"
+        subject: "low brushed charcoal hexagonal display platform on the left third, clean dark navy gradient backdrop"
+      - slug: "arch_grid"
+        title: "Sleek matte black geometric plinth with subtle illuminated floor line"
+        subject: "rectangular beveled matte black plinth placed left-of-center, delicate thin cyan light reflection on dark concrete floor"
+      - slug: "metal_disc"
+        title: "Brushed dark titanium round podium on deep slate banner backdrop"
+        subject: "minimalist brushed dark titanium circular stage on the left third, soft diffused cool overhead spotlight, vast smooth dark background"
+
+  spring_eco_podium:
+    code: "eco"
+    name: "Spring Eco Podiums for Cosmetics & Retail"
+    adobe_category: 8
+    min_sharpness: 12.0
+    aspect_ratio: "16:9"
+    style_anchor: >-
+      commercial product photography studio set, natural morning sunlight, soft botanical leaf shadows,
+      tactile natural travertine stone and frosted glass materials, warm neutral cream and sage green palette,
+      no text, no labels, no logos, no bottles, no people, no hands, wide clean empty copy space on the left half
+    base_keywords:
+      - product podium
+      - cosmetic display
+      - travertine stone
+      - eco friendly
+      - spring background
+      - copy space
+      - minimalist pedestal
+      - natural sunlight
+      - leaf shadow
+      - skincare backdrop
+      - organic beauty
+      - neutral beige
+      - sage green
+      - studio set
+      - commercial mockup
+      - sustainable brand
+      - clean minimalism
+      - warm light
+      - empty stage
+      - tactile texture
+      - botanical shadow
+      - retail banner
+      - spa aesthetic
+      - frosted glass
+      - serene composition
+      - product showcase
+      - wellness theme
+      - soft shadow
+      - no people
+      - modern advertising
+    series_prompts:
+      - slug: "trav_round"
+        title: "Natural travertine round podium with soft spring leaf shadows"
+        subject: "single porous beige travertine stone cylinder podium on the right third, soft morning sunlight casting delicate botanical shadows on warm plaster wall"
+      - slug: "moss_stone"
+        title: "Minimalist limestone pedestal with fresh green moss and copy space"
+        subject: "smooth flat pale limestone display block on the right side with a small neat accent of fresh green moss at the base, airy cream wall background"
+      - slug: "frost_arch"
+        title: "Frosted translucent glass podium on warm sand stone surface"
+        subject: "minimalist frosted translucent glass rectangular block resting on fine travertine surface on the right third, soft warm spring light and clean pale backdrop"
+      - slug: "terracotta_step"
+        title: "Soft matte ceramic tiered podium in warm spring sunlight"
+        subject: "two-level matte unglazed cream ceramic display steps on the right side, subtle dappled sunbeam, uncluttered pale sage wall"
+      - slug: "pebble_stage"
+        title: "Organic smooth river stone podium with warm sunlit backdrop"
+        subject: "wide flat honed cream river stone podium on the right third, minimal dried botanical shadow on smooth warm off-white background"
+
+  tactile_all_feels:
+    code: "tac"
+    name: "Tactile 3D Sensory Backgrounds All the Feels"
+    adobe_category: 8
+    min_sharpness: 4.5
+    aspect_ratio: "16:9"
+    style_anchor: >-
+      high-end tactile 3D abstract commercial background, smooth flowing liquid glass and soft matte ceramic waves,
+      luminous pastel iridescence, refined studio lighting, subtle depth of field,
+      no text, no logos, no objects, no people, large smooth low-contrast gradient area for readable typography
+    base_keywords:
+      - abstract background
+      - liquid glass
+      - tactile texture
+      - iridescent wave
+      - pastel gradient
+      - copy space
+      - modern wallpaper
+      - presentation slide
+      - sensory design
+      - 3d abstract
+      - smooth surface
+      - silk flow
+      - frosted translucent
+      - soft lighting
+      - minimalist backdrop
+      - website header
+      - marketing banner
+      - clean layout
+      - pearlescent sheen
+      - fluid motion
+      - contemporary art
+      - subtle curve
+      - elegant template
+      - luminous color
+      - ceramic texture
+      - calm aesthetic
+      - commercial graphic
+      - airy composition
+      - geometric wave
+      - no people
+    series_prompts:
+      - slug: "pearl_wave"
+        title: "Iridescent liquid glass wave on soft pearl white background"
+        subject: "single sculpted translucent pearlescent glass ribbon sweeping gently along the bottom left corner, expansive silky off-white gradient space above"
+      - slug: "sage_silk"
+        title: "Soft matte sage ceramic folds with luminous spring gradient"
+        subject: "smooth undulating matte sage green and warm ivory ceramic waves curving along the right edge, broad calm low-contrast pastel left area"
+      - slug: "peach_frost"
+        title: "Frosted translucent coral and ivory fluid abstract background"
+        subject: "delicate frosted glass layers in soft apricot and warm cream glowing gently on the lower edge, clean uncluttered pale backdrop for headlines"
+      - slug: "azure_velvet"
+        title: "Smooth liquid sky blue and silver abstract sensory backdrop"
+        subject: "fluid soft sky blue and brushed silver translucent curves rising on the left third, calm airy white-blue negative space on the right"
+      - slug: "lilac_prism"
+        title: "Minimalist frosted lavender prism light refraction background"
+        subject: "subtle sculpted frosted crystal curve casting soft lavender and mint light caustics along one side, clean smooth luminous copy space"
